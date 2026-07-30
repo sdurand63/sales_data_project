@@ -1,5 +1,11 @@
-Date,Product,Sales
-2026-03-12,Painkiller - Judas Priest,100
-2026-04-21,Master of Puppets - Metallica,200
-2026-07-30,Hybrid Theory - Linkin Park,200
-2026-04-29,Servant of the Mind - Volbeat,400
+Date,Product,Artist,Sales
+2026-04-12,Painkiller,Judas Priest,100
+2026-04-21,Master of Puppets,Metallica,200
+2026-05-02,Hybrid Theory,Linkin Park,200
+2026-04-29,Servant of the Mind,Volbeat,400
+2026-05-15,The Number of the Beast,Iron Maiden,300
+2026-05-22,Load,Metallica,200
+2026-05-30,Pyromania,Def Leppard,100
+2026-06-05,Risk,Megadeth,300
+2026-06-12,...And Justice for All,Metallica,200
+2026-06-20,Vitalogy,Pearl Jam,200
